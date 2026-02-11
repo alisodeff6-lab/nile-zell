@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Nil İçin ❤️</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#0f0f0f,#1a1a1a);
+    color:white;
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    flex-direction:column;
+    overflow:hidden;
+}
+
+/* Kalp */
+.heart {
+  width:110px;
+  height:110px;
+  background:#ff2b2b;
+  position:relative;
+  transform:rotate(-45deg);
+  animation:beat 1s infinite;
+}
+
+.heart:before,
+.heart:after{
+  content:"";
+  width:110px;
+  height:110px;
+  background:#ff2b2b;
+  border-radius:50%;
+  position:absolute;
+}
+
+.heart:before{ top:-55px; left:0; }
+.heart:after{ left:55px; top:0; }
+
+@keyframes beat {
+  0%{transform:rotate(-45deg) scale(1);}
+  50%{transform:rotate(-45deg) scale(1.25);}
+  100%{transform:rotate(-45deg) scale(1);}
+}
+
+/* Mektup */
+.letter{
+  margin-top:40px;
+  max-width:520px;
+  text-align:center;
+  font-size:19px;
+  line-height:1.7;
+  animation:fade 3s ease-in;
+}
+
+@keyframes fade {
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+/* Youtube gizleme */
+.music{
+  position:absolute;
+  width:0;
+  height:0;
+  border:0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Müzik -->
+<iframe class="music"
+src="https://www.youtube.com/embed/AWAsI3U2EaE?autoplay=1&loop=1&playlist=AWAsI3U2EaE">
+</iframe>
+
+<div class="heart"></div>
+
+<div class="letter">
+  <h2>Nil'e Bir Mektup</h2>
+
+  <p>
+  Nil…  
+  Son zamanlarda aramızın soğuduğunu hissediyorum ve bu beni gerçekten üzüyor.  
+  Eğer seni kırdıysam ya da yanlış yaptıysam, kalpten söylüyorum — <b>beni affet</b>.  
+  Senin değerini biliyorum ve seni kaybetmek istemiyorum.  
+  Her şeyin yeniden güzel olması için çabalamaya hazırım.  
+  Çünkü kalbimdeki yerin hâlâ aynı… ❤️
+  </p>
+</div>
+
+</body>
+</html>
